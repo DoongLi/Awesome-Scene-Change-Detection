@@ -18,6 +18,7 @@ There are some similar repositories available, but it appears that they have not
 
 #### 2026
 
+- Fast Change Detection of Point Clouds for 3D Map Update Using Hierarchical Structure, `IEEE Sensors`. [[Paper](https://ieeexplore.ieee.org/abstract/document/11803234/)]
 - Is It Still There? Place-Registered Verification Makes VLMs Reliable Scene-Change Detectors, `arXiv`. [[Paper](https://arxiv.org/pdf/2611.18734v1)] [[Code](https://github.com/Oran9er/STILL)]
 - Learning from Automatic 3D Gaussian Splatting Edits for Online Bayesian Scene Change Detection, `arXiv`. [[Paper](https://arxiv.org/pdf/2610.28490)]
 - O-SCD++: Replay-Free Online Scene Change Detection via Recursive Evidence Fusion, `arXiv`. [[Paper](https://arxiv.org/pdf/2610.24462)] [[Code](https://github.com/Chumsy0725/O-SCD)] [[Website](https://chumsy0725.github.io/O-SCD/plusplus)]
@@ -208,6 +209,7 @@ This project is part of [UMAD](https://github.com/IMRL/UMAD). If you find this w
   organization={IEEE}
 }
 ```
+
 
 
 
