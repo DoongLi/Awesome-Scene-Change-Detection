@@ -18,6 +18,7 @@ There are some similar repositories available, but it appears that they have not
 
 #### 2026
 
+- PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments, `arXiv`. [[Paper](https://arxiv.org/pdf/2612.01364)] [[Code](https://github.com/guofan98/PersistGS)]
 - Fast Change Detection of Point Clouds for 3D Map Update Using Hierarchical Structure, `IEEE Sensors`. [[Paper](https://ieeexplore.ieee.org/abstract/document/11803234/)]
 - Is It Still There? Place-Registered Verification Makes VLMs Reliable Scene-Change Detectors, `arXiv`. [[Paper](https://arxiv.org/pdf/2611.18734v1)] [[Code](https://github.com/Oran9er/STILL)]
 - Learning from Automatic 3D Gaussian Splatting Edits for Online Bayesian Scene Change Detection, `arXiv`. [[Paper](https://arxiv.org/pdf/2610.28490)]
