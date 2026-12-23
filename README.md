@@ -18,6 +18,7 @@ There are some similar repositories available, but it appears that they have not
 
 #### 2026
 
+- StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection, `arXiv`. [[Paper](https://arxiv.org/pdf/2612.35960)] [[Website](https://peasant98.github.io/statefulsplats/)]
 - VGGT-∆: 3D Change Detection Made Easy, `arXiv`. [[Paper](https://arxiv.org/pdf/2612.12912)] [[Website](https://centreborelli.github.io/vggt-delta)]
 - PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments, `arXiv`. [[Paper](https://arxiv.org/pdf/2612.01364)] [[Code](https://github.com/guofan98/PersistGS)]
 - Fast Change Detection of Point Clouds for 3D Map Update Using Hierarchical Structure, `IEEE Sensors`. [[Paper](https://ieeexplore.ieee.org/abstract/document/11803234/)]
