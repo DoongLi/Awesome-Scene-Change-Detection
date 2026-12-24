@@ -16,6 +16,10 @@ There are some similar repositories available, but it appears that they have not
 
 ## Paper
 
+#### 2027
+
+- Your Large Vision-Language Model Already Knows How to Localize Changes, `ICLR`. [[Paper](https://arxiv.org/pdf/2612.28977)] [Code (coming soon)] [[Website](https://1124jaewookim.github.io/lvlm-change-localization/)]
+
 #### 2026
 
 - StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection, `arXiv`. [[Paper](https://arxiv.org/pdf/2612.35960)] [[Website](https://peasant98.github.io/statefulsplats/)]
